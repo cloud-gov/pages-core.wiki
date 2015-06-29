@@ -6,30 +6,30 @@ This is a general outline of development phases for this project. Sprints will b
 
 Make it easy for government employees to launch a new static website, edit it over the web, and host it cheaply and securely.
 
-- Fork template or add a site
-- Set up GitHub web hook
-- Configure web-based editor for metadata values
-- Open site in web-based editor
-- Publish site to static host
+- [x] Fork template or add a site
+- [x] Set up GitHub web hook
+- [x] Configure web-based editor for metadata values
+- [x] Open site in web-based editor
+- [x] Publish site to static host
 
 
 ## Collaboration
 
 Allow users to share access to sites and collaborate on content development.
 
-- Add users to existing sites
-- Manage fork-and-pull workflow for users without commit access
-- Lock files while others are editing
-- Include block library for common components
-- Additional service plugins, like .gov search and digital analytics program code
-- Build notification alerts
+- [x] Add users to edit existing sites
+- [ ] Manage fork-and-pull workflow for users without commit access
+- [ ] Lock files while others are editing
+- [ ] Include block library for common components
+- [ ] Additional service plugins, like .gov search and digital analytics program code
+- [ ] Build notification alerts
 
 
 ## Scalability
 
 Move to a scalable production architecture.
 
-- Security: lock down api permissions, lock down who can sign up, handle safe plugins
+- [x] Security: lock down api permissions, lock down who can sign up, handle safe plugins
 - Publish to an S3 bucket
 - Route with CloudFront
 - Allow for custom domains
