@@ -32,5 +32,5 @@ Move to a scalable production architecture.
 - [x] Security: lock down api permissions, lock down who can sign up
 - [ ] handle safe plugins
 - [x] Publish to an S3 bucket
-- Route with CloudFront
-- Allow for custom domains
+- [ ] Route with CloudFront
+- [ ] Allow for custom domains
