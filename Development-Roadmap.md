@@ -21,7 +21,7 @@ Allow users to share access to sites and collaborate on content development.
 - [ ] Manage fork-and-pull workflow for users without commit access
 - [ ] Lock files while others are editing
 - [ ] Include block library for common components
-- [x] Additional service plugins, like .gov search and digital analytics program code
+- [ ] ~~Additional service plugins, like .gov search and digital analytics program code~~ would be addressed by the above item
 - [x] Build notification alerts
 
 
