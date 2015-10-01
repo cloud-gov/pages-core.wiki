@@ -22,7 +22,7 @@ Allow users to share access to sites and collaborate on content development.
 - [ ] Lock files while others are editing
 - [ ] Include block library for common components
 - [ ] Additional service plugins, like .gov search and digital analytics program code
-- [ ] Build notification alerts
+- [x] Build notification alerts
 
 
 ## Scalability
@@ -33,4 +33,4 @@ Move to a scalable production architecture.
 - [ ] handle safe plugins
 - [x] Publish to an S3 bucket
 - [ ] Route with CloudFront
-- [ ] Allow for custom domains
+- [x] Allow for custom domains
