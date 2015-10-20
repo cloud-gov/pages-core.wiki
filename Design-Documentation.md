@@ -17,8 +17,9 @@ This page will house the different design documents that are driving the design 
 ### New User Landing Page
 ![New User Landing Page](https://cloud.githubusercontent.com/assets/12515096/8185308/5f4abfda-1411-11e5-89bd-bad042257dff.png)
 
-### Existing User Landing Page
-![Existing User Landing Page](https://cloud.githubusercontent.com/assets/12515096/8114895/4e5fa5aa-103d-11e5-965f-e9c807f6ae73.png)
+### Authenticated User Dashboard
+## No existing sites
+
 
 ### Site File Listing
 ![pages view 1](https://cloud.githubusercontent.com/assets/170641/8785778/08eb3b22-2ef8-11e5-9d78-670700a87f84.jpg)
