@@ -1,6 +1,6 @@
 Federalist will show a file listing for any repository/project that is added to it. By default, this listing is all of the files in the project, and enables the user to browser through them. However, as part of our effort to break away from `git` paradigms for content editors, we want to lay out the file listing in a more usable way. Instead of showing "files", we want to show the user only the "pages" they should be thinking about with regards to editing content.
 
-Federalist looks for a `_navigation.json` file inside of a project to denote what "files" are "pages" that the user needs to care about. This file can be generated in any form, though for Jekyll sites it is likely best if `_navigation.json` is generated dynamically after each build, to make sure it stays current and up to date.
+Federalist looks for a `_navigation.json` file in the root of a project to denote what "files" are "pages" that the user needs to care about. This file can be generated in any form, though for Jekyll sites it is likely best if `_navigation.json` is generated dynamically after each build, to make sure it stays current and up to date.
 
 The schema for `_navigation.json` is simple.
 
