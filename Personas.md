@@ -1,4 +1,4 @@
-**Reggie Foster** 
+**Riley Foster** 
 Is a deputy digital communications officer. He is in charge of getting information about policies and how to work with bureaus out to the public so they can easily use services. He coordinates all of the social media posts as well as the publicly available content on their web page. He’s trying to create an easy contemporary way of publishing these pages. Once he figures it out, he wants to share it with the rest of his agency because he knows they have problems doing the same thing. 
 
 **Frustrations** 
