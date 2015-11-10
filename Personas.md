@@ -34,6 +34,8 @@ He wants to delegate the content edititing to less experienced members of the te
 - Quick publishing.
 - WYSIWYG style editing
 - Ability to edit files like robot.txt and metadata
+
+
 -----
 
 
