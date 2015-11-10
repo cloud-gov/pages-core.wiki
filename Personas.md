@@ -1,5 +1,5 @@
 **Reggie Foster** 
-Is a deputy digital communications officer in the commerce department. He is in charge of getting information about policies and how to work with commerce bureaus out to the public so they can easily use services. He coordinates all of the social media posts as well as the publicly available content on their web page. He’s trying to create an easy contemporary way of publishing these pages. Once he figures it out, he wants to share it with the rest of his agency because he knows they have problems doing the same thing. 
+Is a deputy digital communications officer. He is in charge of getting information about policies and how to work with bureaus out to the public so they can easily use services. He coordinates all of the social media posts as well as the publicly available content on their web page. He’s trying to create an easy contemporary way of publishing these pages. Once he figures it out, he wants to share it with the rest of his agency because he knows they have problems doing the same thing. 
 
 **Frustrations** 
 - The current agency who manages the Drupal website takes 6 months to make an update after content approval.
@@ -16,7 +16,7 @@ Is a deputy digital communications officer in the commerce department. He is in 
 - Willing to try a few things in her own sandbox and then apply in production with minimal support.
 - Has created some basic websites using squarespace.
 - Works with people from many agencies.
-- Will learn new tools like github with some support.
+- Will learn new tools like Github with some support.
 
 **Key Attributes**:
 - Connector, facilitator
@@ -27,7 +27,7 @@ Is a deputy digital communications officer in the commerce department. He is in 
 - Primarily communications related, and social media and public relations.
 
 **Goals**
-He wants to delegate the content edititing to less experienced members of the team. He would be able to review and approve publication.
+He wants to delegate the content editing to less experienced members of the team. He would be able to review and approve publication.
 
 **Feature Needs**: 
 - A platform that can handle previewing drafts for QA and an informal approval process. 
@@ -62,8 +62,8 @@ Is the Director of Technology for a directorate within the Department of Homelan
 
 **Key Attributes**:
 - High pressure position
-- Impact focused, techncially minded
-- Resillient
+- Impact focused, technically minded
+- Resilient
 - Transitioned from career in private sector
 
 **Job Context**: 
