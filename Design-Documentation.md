@@ -1,12 +1,5 @@
 This page will house the different design documents that are driving the design and development of Federalist. All of these work products are open to future iterations and changes. When appropriate, a change log will be provided to document future iterations. 
 
-## User Profiles
-
-### Site Developer
-![Site Developer User Profile](https://cloud.githubusercontent.com/assets/12515096/8067591/4e12e0ec-0eb4-11e5-89be-e443feb8018e.png)
-
-### Content Editor
-![Content Editor](https://cloud.githubusercontent.com/assets/12515096/8086889/55e22856-0f5d-11e5-9aba-d6477b0d302a.png)
 
 ## Task Flows
 
