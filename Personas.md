@@ -1,5 +1,5 @@
-## **Riley Foster** Communications Director 
-Is a deputy digital communications officer in the commerce department. He is in charge of getting information about policies and how to work with commerce bureaus out to the public so they can easily use services. He coordinates all of the social media posts as well as the publicly available content on their web page. He’s trying to create an easy contemporary way of publishing these pages. Once he figures it out, he wants to share it with the rest of his agency because he knows they have problems doing the same thing. 
+## **Riley Foster**: Communications Evangelist
+Is a deputy digital communications officer. He is in charge of getting information about policies and how to work with the agency's bureaus out to the public so they can easily use services. He coordinates all of the social media posts as well as the publicly available content on their web page. He’s trying to create an easy contemporary way of publishing these pages. Once he figures it out, he wants to share it with the rest of his agency because he knows they have problems doing the same thing. 
 
 **Frustrations** 
 - The current agency who manages the Drupal website takes 6 months to make an update after content approval.
@@ -28,6 +28,7 @@ Is a deputy digital communications officer in the commerce department. He is in 
 - Juggles an extra large load of responsibilities
 - Primarily communications related, and social media and public relations
 - Helping colleagues understand social media and how to use it for government
+- Large constituency: 50k (internal), Agriculture industry and foreign investors (external)
 
 **Goals**
 - He wants to delegate the content editing to less experienced members of the team. He would be able to review and approve publication.
@@ -44,7 +45,7 @@ Is a deputy digital communications officer in the commerce department. He is in 
 -----
 
 
-## **Sasha Tovar** Transparency Creator
+## **Sasha Tovar**: Transparency Creator
 
 Director of Technology for a directorate within the Department of Homeland Security. She is responsible for the technical environment for sharing information with the public about their Freedom of Information Act (FOIA) requests and other things.
 
@@ -92,7 +93,7 @@ Director of Technology for a directorate within the Department of Homeland Secur
 --------
 
 
-##**Taylor Carter** Dev Culture Transformer
+##**Taylor Carter**: Internal Culture Transformer
 is a technical lead, coaching development teams within his agency. She is establishing the use of contemporary processes, tools and methods across the organization. She’d like to create a site that her team can access to learn and share these processes. Taylor is also looking for a solution to quickly publish approved information to serve the public who are interested in information about boarder crossing and customs. 
 
 **Frustrations** 
