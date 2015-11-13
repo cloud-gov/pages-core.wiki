@@ -102,7 +102,7 @@ is a technical lead, coaching development teams within his agency. She is establ
 - Interfaces are inconsistent and overcomplicated for such critical use
 
 **Delighters**:
-- Cuture transformation
+- Culture transformation
 - The US Web Standards and other materials to assist with culture change efforts
 - Simple processes for simple tasks
 
