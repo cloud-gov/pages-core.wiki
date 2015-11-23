@@ -1,10 +1,10 @@
 ## Overall template
 
 
-Navbar
-Grid system
-Buttons
-Labels
+- Navbar
+- Grid system
+- Buttons
+- Labels
 
 
 
