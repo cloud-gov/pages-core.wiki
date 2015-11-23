@@ -20,14 +20,16 @@
 
 
 ## Home (Un-authenticated)
-
-
 * hero
 * button
 * grid (ads)
 * buttons
 * alert (unauthenticated / auth error)
 
+## Add site
+* alerts
+* forms
+* buttons
 
 ## Site build log
 * alerts
