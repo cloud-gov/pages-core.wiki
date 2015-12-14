@@ -19,27 +19,22 @@ Here is an example of a small `_navigation.json`:
 [
   {
     "title": "About",
-    "permalink": "/about/",
     "href": "pages/about.md"
   },
   {
     "title": "Approach",
-    "permalink": "/approach/",
     "href": "pages/approach.md"
   },
   {
     "title": "Work",
-    "permalink": "/work/",
     "href": "pages/work.md",
     "children": [
       {
         "title": "Project 1",
-        "permalink": "/work/",
         "href": "pages/projects/microloans-for-farmers.md"
       },
       {
         "title": "Project 2",
-        "permalink": "/work/",
         "href": "pages/projects/reducing-summer-melt.md"
       }
     ]
