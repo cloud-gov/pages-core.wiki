@@ -18,9 +18,9 @@ According to content designers who have lived with CMS implementations in the wi
 
 * It is difficult to create a system that the user can understand and generate a mental model. Simplicity is our best bet.
 
-*Workflows are problematic in practice. People miss the alerts, forget who needs to review, and publishing happens instead of approval. It is recommended to limit the individuals who can publish the site. 
+* Workflows are problematic in practice. People miss the alerts, forget who needs to review, and publishing happens instead of approval. It is recommended to limit the individuals who can publish the site. 
 
-*Versions are restricted to published content. Drafts are not considered a version by most users.
+* Versions are restricted to published content. Drafts are not considered a version by most users.
 
-*People tend not to publish frequently enough to 'get good at' using a CMS. Design should target the occasional user who may forget how to use the features between sessions.
+* People tend not to publish frequently enough to 'get good at' using a CMS. Design should target the occasional user who may forget how to use the features between sessions.
 
