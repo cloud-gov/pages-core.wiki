@@ -1,4 +1,4 @@
 Welcome to the federalist wiki!
 
 
-![test image](images/test.png)
+![test image](wiki/images/test.png)
