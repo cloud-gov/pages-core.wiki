@@ -1,0 +1,17 @@
+- finish implementing visual design
+- implement findings from on-going usability research
+- improve test coverage for the API, front-end, and S3 buckets (#163)
+- revisit templates, potentially removing the original two in favor of the `federalist-modern-team` and the 18f-guides template on web standards, as used by `federalist-docs`
+- consider how to enable custom layouts and styles. Either by building in tools for adjusting style settings and variables or by setting up start repos and documentation for Agile BPA vendors
+- admin interface (see, restart, and cancel all builds, see build queue length, potentially manage available templates, add users to sites)
+- example sites (for instance, a static JSON API-driven data site) to help users think creatively about how to use Federalist
+- could we do generic build containers (run an arbitrary build script with time-outs)? this is basically possible now with custom ruby plugins, but might be useful for non-Jekyll apps, like just running a `npm` command.
+- document limits (repo size for clone and build size for builds [~7gb total], build time max [not implemented yet, but build containers should terminate after ~5 minutes])
+- time outs for builds
+	- the front-end (or api) checks delay since build time and marks as error if its over timeout time (so that no build looks like its processing forever)
+	- the build containers do something like `shutdown -wait 5 minutes` so they automatically terminate after timeout, but need to make sure this still POSTs back the log messages
+- simplify and isolate AWS permissions for applications
+	- federalist-builder: SQS receive, delete; ECS describe, run
+	- federalist: S3 read (for preview proxy), SQS create
+	- docker image (passed through from API): S3 read/write/delete/list objects
+- clean up error messages to make them more useful and consistent, possibly linking to `federalist-docs` pages for more info
