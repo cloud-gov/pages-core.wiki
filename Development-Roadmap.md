@@ -18,8 +18,8 @@ Make it easy for government employees to launch a new static website, edit it ov
 Allow users to share access to sites and collaborate on content development.
 
 - [x] Add users to edit existing sites
-- [ ] Manage fork-and-pull workflow for users without commit access [#189](https://github.com/18F/federalist/issues/189)
-- [ ] Lock files while others are editing [#190](https://github.com/18F/federalist/issues/190)
+- [x] Manage fork-and-pull workflow for users without commit access [#189](https://github.com/18F/federalist/issues/189)
+- [x] Lock files while others are editing [#190](https://github.com/18F/federalist/issues/190)
 - [ ] Include block library for common components [#191](https://github.com/18F/federalist/issues/191)
 - [x] ~~Additional service plugins, like .gov search and digital analytics program code~~ would be addressed by the above item
 - [x] Build notification alerts
@@ -30,7 +30,7 @@ Allow users to share access to sites and collaborate on content development.
 Move to a scalable production architecture.
 
 - [x] Security: lock down api permissions, lock down who can sign up
-- [ ] handle safe plugins [#186](https://github.com/18F/federalist/issues/186)
+- [x] handle safe plugins [#186](https://github.com/18F/federalist/issues/186)
 - [x] Publish to an S3 bucket
 - [x] Route with CloudFront
 - [x] Allow for custom domains
